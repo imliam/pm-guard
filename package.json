@@ -1,0 +1,40 @@
+{
+  "name": "pm-guard",
+  "version": "0.1.0",
+  "description": "Detect your project's package manager and guard against lock file conflicts",
+  "type": "module",
+  "bin": {
+    "pm-guard": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1",
+    "@inquirer/prompts": "^7.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "package-manager",
+    "lock-file",
+    "npm",
+    "yarn",
+    "pnpm",
+    "bun",
+    "cli"
+  ],
+  "license": "MIT"
+}
